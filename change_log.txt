@@ -1,1 +1,2 @@
 -rw-r--r-- 1 root root 22 Nov 30 08:19 private.sh
+-r-x------ 1 root root 22 Nov 30 08:19 private.sh
